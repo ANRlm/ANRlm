@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">JiaMing Li&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 30, Total Commits  : 3969, Total PRs: 2420, Total Issues: 3, Contributed to (last year): 27</desc>
+        <desc id="descId">Total Stars Earned: 30, Total Commits  : 3974, Total PRs: 2429, Total Issues: 3, Contributed to (last year): 27</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 88.26974064663835;
+        stroke-dashoffset: 88.26048634471664;
       }
     }
   
