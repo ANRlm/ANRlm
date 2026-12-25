@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">JiaMing Li&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 30, Total Commits  : 4388, Total PRs: 2911, Total Issues: 3, Contributed to (last year): 29</desc>
+        <desc id="descId">Total Stars Earned: 30, Total Commits  : 4439, Total PRs: 2972, Total Issues: 3, Contributed to (last year): 30</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 87.59551934732701;
+        stroke-dashoffset: 87.52603116146047;
       }
     }
   
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >2.9k</text>
+      >3k</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -229,7 +229,7 @@
         x="224.01"
         y="12.5"
         data-testid="contribs"
-      >29</text>
+      >30</text>
     </g>
   </g>
     </svg>
